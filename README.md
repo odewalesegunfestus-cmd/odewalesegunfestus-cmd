@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Odewale Segun Festus 👋
 
-<!--
-**odewalesegunfestus-cmd/odewalesegunfestus-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- MSc Industrial Chemistry
+- BSc Pure and Applied Chemistry
+- Research Interest: Machine Learning for Catalysis
+- Focus Area: Transition Metal Oxide Electrocatalysts for Green Hydrogen Production
+- Learning Python, Data Science, Machine Learning and Digital Catalysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Project
+
+### ML-TMO-Electrocatalyst-Discovery
+
+Machine learning-guided discovery of multimetal transition metal oxide electrocatalysts for green hydrogen production.
+
+Repository:
+https://github.com/odewalesegunfestus-cmd/ml-tmo-electrocatalyst-discovery
+
+## Skills
+
+- Python
+- Pandas
+- Matplotlib
+- Scikit-Learn
+- Data Analysis
+- Catalysis Research
+
+## Research Goals
+
+- AI for Chemistry
+- Machine Learning Accelerated Catalysis
+- Green Hydrogen Production
+- Sustainable Energy Materials
+
+## Contact
+
+GitHub: https://github.com/odewalesegunfestus-cmd
