@@ -1,38 +1,55 @@
-# Hi, I'm Odewale Segun Festus 👋
+# Hi, I'm Odewale Segun Festus
 
-## About Me
+## Research Interests
 
-- MSc Industrial Chemistry
-- BSc Pure and Applied Chemistry
-- Research Interest: Machine Learning for Catalysis
-- Focus Area: Transition Metal Oxide Electrocatalysts for Green Hydrogen Production
-- Learning Python, Data Science, Machine Learning and Digital Catalysis
+- Machine Learning for Catalysis
+- Transition Metal Oxide Electrocatalysts
+- Green Hydrogen Production
+- Materials Data Science
+- Sustainable Energy
 
-## Current Project
+## Current Projects
 
-### ML-TMO-Electrocatalyst-Discovery
-
-Machine learning-guided discovery of multimetal transition metal oxide electrocatalysts for green hydrogen production.
-
+### 1. Machine Learning for Catalyst Discovery
 Repository:
-https://github.com/odewalesegunfestus-cmd/ml-tmo-electrocatalyst-discovery
+ml-tmo-electrocatalyst-discovery
+
+Focus:
+- Gaussian Process Regression
+- Virtual Catalyst Generation
+- Catalyst Ranking
+- Green Hydrogen Catalysts
+
+### 2. Electrocatalyst Data Analysis
+Repository:
+electrocatalyst-data-analysis
+
+Focus:
+- Data Cleaning
+- Statistical Analysis
+- Catalyst Performance Evaluation
+
+### 3. Materials Data Visualization
+Repository:
+materials-data-visualization
+
+Focus:
+- Correlation Analysis
+- Heatmaps
+- Feature Ranking
+- Scientific Visualization
 
 ## Skills
 
 - Python
 - Pandas
+- NumPy
 - Matplotlib
+- Seaborn
 - Scikit-Learn
 - Data Analysis
-- Catalysis Research
+- Machine Learning
 
-## Research Goals
+## Current Goal
 
-- AI for Chemistry
-- Machine Learning Accelerated Catalysis
-- Green Hydrogen Production
-- Sustainable Energy Materials
-
-## Contact
-
-GitHub: https://github.com/odewalesegunfestus-cmd
+Develop machine-learning-assisted catalyst discovery workflows for transition metal oxide electrocatalysts for green hydrogen production.
